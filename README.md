@@ -1,91 +1,59 @@
 # ¡Hola! 👋 Soy Thiago Sebastián Oliva
-
-![Buenos Aires, Argentina](https://img.shields.io/badge/Location-Buenos%20Aires,%20Argentina-blue)
-![Ciencia de Datos](https://img.shields.io/badge/Field-Ciencia%20de%20Datos-green)
-
-
-## Sobre Mí
-
-Soy un estudiante de **Licenciatura en Ciencia de Datos** en la **Universidad Nacional de San Martín**, apasionado por el análisis, la programación y la visualización de datos. Mi objetivo es resolver problemas complejos utilizando herramientas tecnológicas y técnicas de ciencia de datos, y estoy buscando oportunidades para aplicar mis conocimientos en un entorno profesional mientras sigo aprendiendo y creciendo en este campo.
-
----
-
-## 🛠️ Habilidades Técnicas
-
-- **Lenguajes de Programación**: Python (Pandas, NumPy, Matplotlib, Scikit-learn), R (tidyverse).
-- **Bases de Datos**: MySQL, SQL Server, BigQuery.
-- **Visualización de Datos**: Power BI.
-- **Plataformas en la Nube**: Google Cloud Platform.
-- **Control de Versiones**: Git/GitHub.
-- **Desarrollo Web**: HTML, CSS, JavaScript.
-
----
-
+ 
+![Ubicación](https://img.shields.io/badge/Ubicaci%C3%B3n-Buenos%20Aires%2C%20Argentina-blue) ![Campo](https://img.shields.io/badge/Campo-Ciencia%20de%20Datos-green)
+ 
+## Sobre mí
+ 
+Estudiante avanzado de la Licenciatura en Ciencia de Datos en la Universidad Nacional de San Martín (70 % completado). Trabajo con SQL y Python, y en proyectos universitarios armé un data warehouse con pipeline ETL, un dashboard en Power BI y un recomendador de películas con procesamiento de lenguaje natural.
+ 
+Busco una pasantía en análisis de datos donde convertir datos comerciales en decisiones y seguir aprendiendo.
+ 
+## 🚀 Proyectos destacados
+ 
+Trabajos prácticos universitarios en equipo, con datos simulados.
+ 
+- **[TechHogar: data warehouse y dashboard comercial](https://github.com/thiago-oliva/techhogar-data-warehouse)**: data warehouse con modelo estrella que integra PostgreSQL (Supabase) y MongoDB mediante un pipeline ETL en Python, con un dashboard en Power BI. `Python` `SQL` `Power BI` `MongoDB`
+- **[Recomendador de películas con lenguaje natural](https://github.com/thiago-oliva/recomendador-peliculas-nlp)**: sistema que combina el historial de un usuario con una consulta en lenguaje natural, comparando TF-IDF y embeddings de Sentence Transformers. `Python` `NLP` `spaCy` `scikit-learn`
+ 
+### Otros repositorios
+ 
+- [Proyecto final de Machine Learning sobre salud mental](https://github.com/thiago-oliva/proyecto-final-machinelearning-salud-mental)
+- [Proyecto final de SQL (Harry Potter)](https://github.com/thiago-oliva/proyecto-final-sql-harry-potter)
+- [Proyecto final de Google Cloud (Argideal)](https://github.com/thiago-oliva/proyecto-final-googlecloud-argideal)
+- [Librería de DataFrames en Java](https://github.com/thiago-oliva/Libreria-Java-Dataframes)
+ 
+## 🛠️ Habilidades técnicas
+ 
+- **Lenguajes:** Python (Pandas, NumPy, Scikit-learn), SQL, R
+- **Visualización y BI:** Power BI, Tableau, Looker Studio, Excel, Matplotlib, Seaborn
+- **Bases de datos:** MySQL, SQL Server, BigQuery, Supabase (PostgreSQL), MongoDB
+- **ETL y automatización:** pipelines en Python, integración de múltiples fuentes de datos
+- **Nube y herramientas:** Google Cloud Platform, Git, GitHub, Jupyter Notebook
+ 
 ## 📚 Educación
-
-### Licenciatura en Ciencia de Datos
-**Universidad Nacional de San Martín**  
-_03/2022 - Presente_  
-- Cursando el segundo año y con muchas ganas de seguir aprendiendo.
-- Participación en proyectos académicos que involucran análisis de datos, visualización y modelado predictivo.
-
-### Bachiller en Economía y Administración
-**Instituto Evangélico Americano**  
-_02/2017 – 11/2021_  
-- Formación en economía, administración y habilidades analíticas, con enfoque en la resolución de problemas y toma de decisiones.
-
----
-
+ 
+- **Licenciatura en Ciencia de Datos**, Universidad Nacional de San Martín. 2022 – actualidad (75 % completado).
+- **Bachiller en Economía y Administración**, Instituto Evangélico Americano. 2016 – 2021.
+ 
 ## 📜 Certificaciones
-
-- **Bases de Datos SQL** - Tecno3F, 2024  
-  Aprendizaje de MySQL para el análisis y manipulación de datos. Desarrollo de un proyecto final aplicando consultas SQL avanzadas.
-
-- **Introducción a Power BI** - DataCamp, 2024  
-  Creación de visualizaciones interactivas y dashboards. Conexión de datos y transformación en insights valiosos.
-
----
-
-## 💼 Experiencia y Proyectos
-
-### Proyectos Académicos
-- **Análisis Predictivo**: Desarrollo de modelos predictivos utilizando Python y Scikit-learn.
-- **Visualización de Datos**: Creación de dashboards interactivos en Power BI para presentar insights clave.
-- **Bases de Datos**: Diseño y optimización de bases de datos SQL para proyectos académicos.
-  
-## 🚀 Explora Mis Proyectos
-
-¡Te invito a explorar mis otros repositorios para ver los proyectos en los que he trabajado!😊
-
----
-
-## 🌟 Aptitudes
-
-- Trabajo en equipo y colaboración en entornos multidisciplinarios.
-- Adaptabilidad y capacidad para aprender nuevas tecnologías rápidamente.
-- Habilidad para explicar conceptos técnicos a audiencias no técnicas.
-- Pensamiento crítico y resolución de problemas.
-
----
-
+ 
+- Visión Artificial para Industrias, Tecno3F, 2026
+- IA para Pymes, Tecno3F, 2026
+- Ciencia de Datos y Cybersecurity, Beca Santander, 2025
+- Bases de Datos SQL, Tecno3F, 2024
+- Introducción a Power BI, DataCamp, 2024
+ 
+Las constancias están en el repositorio [certificates](https://github.com/thiago-oliva/certificates).
+ 
 ## 🌍 Idiomas
-
-- **Español**: Nativo
-- **Inglés**: Avanzado
-- **Portugués**: Intermedio
-
----
-
+ 
+Español (nativo), inglés (avanzado, Cambridge B2 First for Schools) y portugués (intermedio).
+ 
 ## 📫 Contacto
-
-¡No dudes en contactarme si tienes alguna pregunta o quieres colaborar en algún proyecto!
-
-- **LinkedIn**: [Thiago Oliva](www.linkedin.com/in/thiago-sebastian-oliva)
-- **Email**: tseoliva@gmail.com
-- **Teléfono**: +54 11 2674-9139
-
----
-
+ 
+- LinkedIn: [thiago-sebastian-oliva](https://www.linkedin.com/in/thiago-sebastian-oliva)
+- Email: tseoliva@gmail.com
+ 
 ## 💡 Intereses
 
 - **Ciencia de Datos**: Análisis predictivo, machine learning y visualización de datos.
